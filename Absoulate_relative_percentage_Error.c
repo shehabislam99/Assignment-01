@@ -18,7 +18,7 @@ int main()
      for (int i = 0; i < 3; i++)
      {
           absoluteE[i] = fabs(givenV - approxV[i]);
-          relativeE[i] = fabs(absoluteE[i] / givenV);
+          relativeE[i] = absoluteE[i] / givenV;
           percentageE[i] = relativeE[i] * 100;
      }
 
@@ -31,7 +31,7 @@ int main()
           }
      }
 
-     printf("\nRelative Percentage Error Respectively:\n");
+     printf("\nAbsolute Relative Percentage Error Respectively:\n");
      for (int i = 0; i < 3; i++)
      {
           printf(" %.4f %.4f %.4f\n", absoluteE[i], relativeE[i], percentageE[i]);
